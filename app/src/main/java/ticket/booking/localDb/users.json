@@ -1,0 +1,29 @@
+[
+  {
+    "user_id": "abc123",
+    "name": "Aditya Kumar",
+    "password": "abc132",
+    "ticket_booked" : [
+      {
+        "source" : "Bangalore",
+        "destination": "Delhi",
+        "date_of_travel": "2025-08-12T18:30:00Z",
+        "train" : {
+          "train_id": "bacs",
+          "train_no": 12345,
+          "seats": [
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0]
+          ],
+          "stations": {
+            "Bangalore": "13:50:00",
+            "Jaipur": "12:00:00",
+            "Delhi": "01:30:00"
+          }
+        }
+      }
+    ]
+  }
+]
